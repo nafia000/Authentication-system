@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "email": "john@example.com",
+      "password": "password123",
+      "fullName": "John Doe",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop",
+      "createdAt": "2026-02-17T10:00:00Z"
+    },
+    {
+      "username": "nafiav",
+      "email": "nafiav@gmail.com",
+      "password": "nafia1212@",
+      "fullName": "Nafia V",
+      "avatar": "",
+      "createdAt": "2026-12-10T09:13:14.963Z",
+      "emailVerified": false,
+      "id": "bWjHolay11c"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
